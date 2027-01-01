@@ -98,6 +98,10 @@ addEventListener('keydown', (e) => {
 });
 
 // ---------- Inicio ----------
+// Versión web: invita a descargar el juego para PC.
+const DESCARGA_PC = 'https://github.com/juantecinfo-sketch/kaelum/releases/latest/download/Kaelum-Setup-Windows-x64.exe';
+const LOGO_WINDOWS = '<svg class="logo-windows" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg>';
+
 function inicio() {
   salirDeModo();
   mostrarVitrina();
@@ -121,7 +125,18 @@ function inicio() {
         <button class="boton" data-ir="ajustes">Ajustes</button>
         ${esApp ? '<button class="boton peligro" data-ir="salir">Salir</button>' : ''}
       </div>
-    </div>`, { transparente: true });
+    </div>
+    ${!esApp && !sessionStorage.getItem('kaelum-aviso-pc') ? `
+    <aside class="aviso-pc">
+      <button class="cerrar-aviso" data-cerrar-aviso aria-label="Cerrar aviso">×</button>
+      ${LOGO_WINDOWS}
+      <div><b>Juega mejor en tu PC</b>
+        <p>Descárgalo para Windows 11 o 10: va más fluido, a pantalla completa y sin internet.</p>
+        <a class="boton principal" href="${DESCARGA_PC}" target="_blank" rel="noopener">Descargar para PC</a></div>
+    </aside>` : ''}`, { transparente: true });
+  d.querySelector('[data-cerrar-aviso]')?.addEventListener('click', (e) => {
+    e.stopPropagation(); sessionStorage.setItem('kaelum-aviso-pc', '1'); d.querySelector('.aviso-pc')?.remove();
+  });
   d.style.background = 'linear-gradient(90deg, rgba(12,14,30,.92) 0%, rgba(12,14,30,.55) 45%, rgba(12,14,30,0) 70%)';
   on(d, '[data-ir]', ({ ir }) => ({
     jugar: () => elegirModo({}), historia, duelo: () => elegirJugadores({ modo: 'carrera', dosJugadores: true }),

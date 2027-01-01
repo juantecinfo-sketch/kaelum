@@ -50,7 +50,7 @@ function Contador({ n }) {
 function BotonDescarga({ grande, claro }) {
   return (
     <a className={`btn ${claro ? 'blanco' : 'prim'} ${grande ? 'grande' : ''}`} href={DESCARGA}>
-      <Icono n="windows" /> Descargar para Windows
+      <Icono n="windows" /> Descargar para PC
     </a>
   );
 }
@@ -58,7 +58,7 @@ function BotonDescarga({ grande, claro }) {
 function BotonJugar({ grande }) {
   return (
     <a className={`btn o ${grande ? 'grande' : ''}`} href={JUGAR}>
-      <Icono n="jugar" /> Jugar en la web
+      <Icono n="jugar" /> Jugar
     </a>
   );
 }
@@ -101,7 +101,7 @@ function Hero({ abrir }) {
         <BotonDescarga grande claro />
         <BotonJugar grande />
       </div>
-      <p className="req an">Windows 10 y 11 · 64 bits · versión {VERSION} · {TAMANO}</p>
+      <p className="req an">Recomendado: descárgalo en tu PC con Windows 11 o 10 (64 bits) · versión {VERSION} · {TAMANO}</p>
       <div className="escena an" ref={escena}>
         <button className="cap-hero" onClick={() => abrir('01-inicio')} aria-label="Ampliar la pantalla de inicio de Kaelum">
           <img src={img('01-inicio')} alt="Pantalla de inicio de Kaelum: Lyra y Fenn en el Bosque Esmeralda junto al menú" width="1600" height="900" />
