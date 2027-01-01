@@ -4,6 +4,7 @@ Juego de matemáticas en 3D para Windows. Practica suma, resta, multiplicación 
 Aquí fallar no te saca del juego: la flecha sale desviada, se explica cómo se resuelve y esa operación vuelve
 más tarde como revancha.
 
+**Jugar en el navegador:** https://kaelum-juego.netlify.app/jugar/ ·
 **Descargar:** [última versión para Windows](https://github.com/juantecinfo-sketch/kaelum/releases/latest) ·
 **Página:** https://kaelum-juego.netlify.app
 

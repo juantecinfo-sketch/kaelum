@@ -8,6 +8,8 @@ export const TAMANO = '118 MB';
 export const GITHUB = `https://github.com/${REPO}`;
 export const DESCARGA = `${GITHUB}/releases/latest/download/${ARCHIVO}`;
 export const RELEASES = `${GITHUB}/releases`;
+// Versión web del juego: se compila desde ../codigo con `npm run juego` y queda en public/jugar/.
+export const JUGAR = '/jugar/';
 
 export const CIFRAS = [
   [4, 'modos de juego'],
@@ -69,6 +71,7 @@ export const ICONOS = {
   windows: '<path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z"/>',
   github: '<path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
   descarga: '<path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>',
+  jugar: '<path d="M8 5.5v13l10.5-6.5z"/>',
   flecha: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   cerrar: '<path d="M6 6l12 12M18 6L6 18"/>',
 };
@@ -86,7 +89,8 @@ export const FUNCIONES = [
 
 export const PREGUNTAS = [
   ['¿Cuánto cuesta?', 'Nada. Kaelum es gratis y su código es abierto.'],
-  ['¿Necesita internet?', 'Solo para descargarlo. Después se juega sin conexión y sin crear cuentas.'],
+  ['¿Necesita internet?', 'Para jugar en la web, sí. La versión de Windows solo lo necesita para descargarse; después se juega sin conexión y sin crear cuentas.'],
+  ['¿Puedo jugar sin instalar nada?', 'Sí: pulsa "Jugar en la web" y se abre en el navegador, en computadora o tableta. Va mejor con teclado y en una pantalla grande. El progreso queda guardado en ese navegador.'],
   ['¿Qué operaciones practica?', 'Suma, resta, multiplicación, división y un modo mixto. Cada una tiene 10 niveles: más alto, números más grandes y menos tiempo.'],
   ['¿Por qué Windows muestra un aviso al instalar?', 'El instalador todavía no está firmado digitalmente, y Windows SmartScreen avisa con los programas nuevos. Pulsa "Más información" y luego "Ejecutar de todos modos". Puedes revisar el código en GitHub antes de instalarlo.'],
   ['¿En qué equipos funciona?', 'En Windows 10 y 11 de 64 bits. Se probó en una laptop con gráfica integrada (Intel Iris Xe). Si el equipo no da más, la calidad baja sola.'],

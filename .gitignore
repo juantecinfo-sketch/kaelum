@@ -17,3 +17,6 @@ codigo/release/
 codigo/dist/
 !codigo/build/
 entregables/*.exe
+
+# Netlify local
+.netlify/

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import {
   CIFRAS, MODOS, MUNDOS, ERROR_ENSENA, FUNCIONES, PREGUNTAS, ICONOS,
-  DESCARGA, GITHUB, RELEASES, VERSION, TAMANO,
+  DESCARGA, GITHUB, RELEASES, VERSION, TAMANO, JUGAR,
 } from './datos.js';
 
 const img = (n) => `/capturas/${n}.webp`;
@@ -55,6 +55,14 @@ function BotonDescarga({ grande, claro }) {
   );
 }
 
+function BotonJugar({ grande }) {
+  return (
+    <a className={`btn o ${grande ? 'grande' : ''}`} href={JUGAR}>
+      <Icono n="jugar" /> Jugar en la web
+    </a>
+  );
+}
+
 function Cabecera() {
   const [sombra, setSombra] = useState(false);
   useEffect(() => {
@@ -70,6 +78,7 @@ function Cabecera() {
       </nav>
       <div className="der">
         <a className="enlace" href={GITHUB}><Icono n="github" />GitHub</a>
+        <a className="enlace" href={JUGAR}><Icono n="jugar" />Jugar</a>
         <a className="btn prim" href="#descargar">Descargar</a>
       </div>
     </div></header>
@@ -85,12 +94,12 @@ function Hero({ abrir }) {
   };
   return (
     <section className="hero" id="inicio" onMouseMove={mover}><div className="w">
-      <span className="eti an">Gratis · Código abierto · Windows</span>
+      <span className="eti an">Gratis · Código abierto · Web y Windows</span>
       <h1 className="an"><span>Las matemáticas,</span> <em>convertidas en aventura.</em></h1>
       <p className="lead an">Un juego en 3D para practicar suma, resta, multiplicación y división con Lyra y su lobo Fenn. Aquí fallar no te saca del juego: te enseña.</p>
       <div className="ctas an">
         <BotonDescarga grande claro />
-        <a className="btn o grande" href={GITHUB}><Icono n="github" /> Ver el código</a>
+        <BotonJugar grande />
       </div>
       <p className="req an">Windows 10 y 11 · 64 bits · versión {VERSION} · {TAMANO}</p>
       <div className="escena an" ref={escena}>
@@ -222,7 +231,7 @@ function Descargar() {
           <div className="kicker claro">Descargar</div>
           <h2 className="t">Listo para jugar.</h2>
           <p className="sub">Descarga el instalador, ábrelo y sigue los pasos. Se crea un acceso directo en el escritorio.</p>
-          <div className="ctas izq"><BotonDescarga grande claro /><a className="btn o grande" href={RELEASES}>Todas las versiones</a></div>
+          <div className="ctas izq"><BotonDescarga grande claro /><BotonJugar grande /></div>
           <p className="req">Versión {VERSION} · {TAMANO} · Windows 10 y 11 de 64 bits</p>
         </div>
         <ol className="pasos">
