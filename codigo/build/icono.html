@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}</style></head>
+<body>
+<!-- Fuente del ícono. Se convierte a icono.png con Chrome sin ventana (ver LEEME). -->
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262B55"/><stop offset="1" stop-color="#12152C"/></linearGradient>
+    <linearGradient id="luz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ECC71"/><stop offset=".35" stop-color="#3498DB"/><stop offset=".7" stop-color="#9B59B6"/><stop offset="1" stop-color="#F39C12"/></linearGradient>
+    <filter id="brillo" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#fondo)"/>
+  <g filter="url(#brillo)" fill="none" stroke="url(#luz)" stroke-linecap="round" stroke-width="30">
+    <path d="M196 110 Q380 256 196 402"/>
+    <path d="M196 110 L196 402" stroke-width="10" stroke="#e8f4ff"/>
+    <path d="M132 256 L380 256" stroke-width="18" stroke="#F1C40F"/>
+    <path d="M350 226 L392 256 L350 286" stroke-width="18" stroke-linejoin="round" stroke="#F1C40F"/>
+  </g>
+  <circle cx="132" cy="256" r="14" fill="#F1C40F"/>
+</svg>
+</body></html>

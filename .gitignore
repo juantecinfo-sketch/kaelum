@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+out/
+build/
+dist/
+.output/
+.nuxt/
+.DS_Store
+Thumbs.db
+# la copia del codigo para el cliente se genera, no se guarda en Git
+entregables/05-entrega/codigo-*.zip
+entregables/05-entrega/codigo-*.sha256.txt
+
+codigo/release/
+codigo/dist/
+!codigo/build/
+entregables/*.exe
